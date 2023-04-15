@@ -2,6 +2,8 @@ This is how you can add a custom `references` handler:
 
 ```lua
 local make_entry = require "telescope.make_entry"
+local pickers = require "telescope.pickers"
+local finders = require("telescope.finders")
 
 local function filter_entries(results)
   local current_file = vim.api.nvim_buf_get_name(0)
